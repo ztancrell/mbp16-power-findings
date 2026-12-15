@@ -7,3 +7,7 @@ Live page: https://ztancrell.github.io/mbp16-power-findings/
 
 A single static `index.html` (chart data embedded). The research itself lives in a private repository;
 this repo publishes only the conclusions and the downsampled measurements behind the charts.
+
+## License
+
+GPL-3.0; see [LICENSE](LICENSE).
